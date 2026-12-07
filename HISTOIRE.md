@@ -1,0 +1,27 @@
+# Noé • 30 jours pour survivre — bible de la série
+
+## Concept
+Noé, 20 ans, zéro expérience de survie, partait à Ibiza. Son avion s'est crashé sur une île déserte.
+Les secours arrivent dans 30 jours. Chaque jour, les abonnés votent A ou B en commentaire :
+le choix le plus voté décide de la suite. Un bon choix, il survit ; un mauvais… game over.
+Choix réalistes et durs (abri, eau, feu, chasse, pêche, forêt, grotte, plage, radeau…), pas des énigmes.
+Pas de public / arène : une vraie île (style voxel pixel, HUD de jeu en haut).
+
+## Personnages et voix (ElevenLabs, compte de Kélian)
+- Noé : voix « Zak - Young & Natural French Male », drôle, à double sens, vraiment effrayé quand c'est dangereux.
+- Narrateur : « David Tyserre - Documentary Narrator ».
+- Radio des secours : « Fred - Radio Host ».
+- Pince : le crabe, allié de Noé (couinements).
+
+## Comptes
+- TikTok @100jours.noe (nom « Noé • 100 jours… » modifiable à partir du 14/12/2026, identifiant à partir du 06/01/2027)
+- Instagram @30jours.noe
+- Publication via Buffer (org « My organization ») ; vidéo hébergée sur raw.githubusercontent.com de ce dépôt.
+
+## Épisodes
+| Jour | Titre | Choix proposé | Résultat du vote |
+|---|---|---|---|
+| 1 | Le crash | A : abri sur la plage / B : explorer la forêt pour l'eau | (en attente) |
+
+## État de Noé après le dernier épisode
+- Vie : 45 % · Inventaire : radio, Pince · Lieu : plage, nuit qui tombe
