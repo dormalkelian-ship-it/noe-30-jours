@@ -8,7 +8,8 @@
 4. Voix : ElevenLabs (Chrome de Kélian), Text to Speech, modèle Eleven v4, tags d'émotion ([terrified], [sighs]…),
    une génération par voix avec [long pause] entre répliques ; télécharger via le bouton du lecteur (MP3).
    Récupérer les fichiers dans le dossier Téléchargements (dossier connecté), découper avec ASR (`asr.py`) ou `split.py`.
-   ÉCONOMISER LES CRÉDITS : réutiliser les ambiances/bruitages de `moteur/noe3/vox/sfx_*.mp3`, ne générer un nouveau bruitage que si indispensable.
+   ÉCONOMISER LES CRÉDITS : musiques et bruitages dans `moteur/lib/` (Pixabay, voir LISEZMOI) et `moteur/noe3/vox/sfx_*.mp3`.
+   Un son manquant : le prendre sur Pixabay (ou Freesound en CC0 uniquement) plutôt que de le générer sur ElevenLabs.
 5. Rendre la vidéo (1080x1920), vérifier quelques images + transcription, déposer `episodes/jour-XX.mp4`, push.
 6. Envoyer à Kélian la vidéo + légende + réponses aux commentaires prévues, et ATTENDRE SON « OK » explicite.
 7. Après son OK : Buffer create_post (TikTok 6b1604155ead0a865d3c57cf, Instagram reel 6b16c5eb5ead0a865d45a9f7),
