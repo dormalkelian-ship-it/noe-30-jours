@@ -36,3 +36,13 @@
 8. **Durée** : 60 à 90 s, une partie par jour à 19 h.
 9. **Réponses aux commentaires** (après l'OK de Kélian) : en tant que Noé, courtes et drôles, et toujours relancer
    le vote (« Note ton mot pour demain 👀 »).
+
+## Accroche « quiproquo » (idée de Kélian, vue chez jordan.glowup)
+Plan d'ouverture trompeur de 2-3 s qui fait croire à autre chose (allusion coquine), puis révélation innocente liée à la survie.
+Noé a 20 ans. Rester dans l'ALLUSION : jamais de nudité, de geste explicite ni de mot cru, sinon TikTok limite la vidéo.
+Banque d'idées :
+- Vu de dos sous la cabane, Noé s'active en rythme et souffle « allez… allez… encore un peu… » → il frotte deux bâtons pour faire du FEU.
+- « Elle est énorme… et tellement dure… j'y arriverai jamais » → une noix de COCO qu'il essaie d'ouvrir.
+- Pince sur ses fesses + Noé qui crie « AH ! Pas là ! » → le crabe l'a pincé en pêchant.
+- « Je suis tout mouillé, c'était trop bien » → il sort de la rivière / de la pluie.
+Une seule par épisode max, toujours en tout premier plan.
