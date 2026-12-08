@@ -47,3 +47,19 @@ Banque d'idées :
 - « Je suis tout mouillé, c'était trop bien » → il sort de la rivière / de la pluie.
 OBLIGATOIRE : une accroche quiproquo NOUVELLE dans CHAQUE épisode (jamais deux fois la même), en tout premier plan, liée à l action du jour.
 Après usage, la noter dans HISTOIRE.md (colonne ou ligne « Accroche ») pour ne pas la refaire, et ajouter 2 nouvelles idées à la banque.
+
+## Veille du 08/12 (vidIQ, vidéos qui font 5 à 170 fois la moyenne de leur compte, francophones, 30 derniers jours)
+- hugosurvie « Le vol de nuit (partie 2) » : 908 k vues (10x sa moyenne). Avion, survie, horreur : très proche de nous.
+  Il affiche le sondage dès la 1re image et la voix commence directement par le résultat du vote précédent.
+- choisisvite.fr : 221 k vues avec seulement 4 k abonnés. Légende : « Partie 2 : vous avez voté BALCON ».
+  Situation au TU et vote en 1 mot.
+- le.declic.cortex « PLUS DE FREINS » : 284 k vues (115x sa moyenne). Le titre-choc fait 3 mots en majuscules.
+- la.zone.morte : chaque action d'engagement vaut des points (like = une option, commentaire = l'autre…), et c'est l'option
+  qui récolte le plus d'engagement qui gagne.
+- Points communs : un texte de 2 à 4 mots en MAJUSCULES dès la 1re image, une voix dès la 1re seconde, musique tendue
+  avec des bruitages, et 60 à 130 s.
+→ Pour Noé :
+  1. Ouvrir par un TITRE-CHOC de 2 à 4 mots en majuscules (« IL A LE VERTIGE », « LA BÊTE EST LÀ ») en même temps que
+     l'accroche quiproquo.
+  2. La voix commence à 0 s.
+  3. Toujours écrire « Partie N : vous avez voté COCO » dans la légende.
