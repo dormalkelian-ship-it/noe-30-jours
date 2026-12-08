@@ -1,8 +1,8 @@
-# Procédure quotidienne (préparation 17 h, publication 19 h, heure de Paris)
+# Procédure quotidienne (préparation vers 7 h 47, validation de Kélian le matin, publication 19 h, heure de Paris)
 
 RÈGLE 0 : regarder HISTOIRE.md avant tout. Si l'épisode du jour est déjà produit (statut « prêt » ou « programmé »
 pour aujourd'hui), NE PAS en produire un nouveau : vérifier seulement que sa publication est bien programmée dans Buffer
-et prévenir Kélian. Ne produire le Jour N que si le Jour N-1 a été publié la veille (au moins ~18 h de votes).
+et prévenir Kélian. Ne produire le Jour N que si le Jour N-1 a été publié la veille (votes comptés le matin, ~12 h après la publication).
 Le jour de publication, mettre aussi une story Instagram (Buffer, instagram type story, teaser vertical ≤ 15 s
 « Nouvel épisode ! Jour N », fichier episodes/jour-XX-story.mp4).
 
