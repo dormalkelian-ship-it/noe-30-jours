@@ -1,5 +1,11 @@
 # Procédure quotidienne (préparation 17 h, publication 19 h, heure de Paris)
 
+RÈGLE 0 : regarder HISTOIRE.md avant tout. Si l'épisode du jour est déjà produit (statut « prêt » ou « programmé »
+pour aujourd'hui), NE PAS en produire un nouveau : vérifier seulement que sa publication est bien programmée dans Buffer
+et prévenir Kélian. Ne produire le Jour N que si le Jour N-1 a été publié la veille (au moins ~18 h de votes).
+Le jour de publication, mettre aussi une story Instagram (Buffer, instagram type story, teaser vertical ≤ 15 s
+« Nouvel épisode ! Jour N », fichier episodes/jour-XX-story.mp4).
+
 1. Cloner ce dépôt. Moteur : `moteur/noe3/engine.py` (+ `moteur/noe2/noe.py` pour musique/bruitages 8-bit/sous-titres).
    Dépendances : python3, numpy, pillow, ffmpeg. Exemple d'épisode complet : `moteur/noe3/j1.py`.
 2. Lire les commentaires du dernier épisode (Chrome de Kélian : TikTok @100jours.noe, Instagram @30jours.noe), compter A/B.

@@ -447,9 +447,13 @@ def island_bg(c, wreck=True, night=0.0):
     gradient(c.img, top, bot, 0, H)
     sk = c.cvp(0.15)
     stars(sk, t)
-    sk.ell(560, 300, 680, 420, (255, 172, 84))
-    for i in range(5):
-        sk.rect(550, 360 + i * 10, 690, 362 + i * 10, bot)
+    if night < 0.5:
+        sk.ell(560, 300, 680, 420, (255, 172, 84))
+        for i in range(5):
+            sk.rect(550, 360 + i * 10, 690, 362 + i * 10, bot)
+    else:   # lune
+        sk.ell(600, 120, 670, 190, (236, 236, 250))
+        sk.ell(622, 112, 690, 180, top)
     for i in range(4):
         cloud(sk, ((i * 260 + t * 8) % 1200) - 300, 120 + i * 60, 1.0 - i * 0.12)
     sea = c.cvp(0.5)
@@ -621,6 +625,8 @@ def icon(d, name, x, y):
         d.rectangle([x + 6, y + 11, x + 19, y + 19], fill=(236, 92, 50)); d.rectangle([x + 3, y + 5, x + 8, y + 10], fill=(236, 92, 50)); d.rectangle([x + 17, y + 5, x + 22, y + 10], fill=(236, 92, 50))
     elif name == "coco":
         d.rectangle([x + 7, y + 6, x + 18, y + 19], fill=(120, 76, 42))
+    elif name == "abri":
+        d.polygon([(x + 3, y + 20), (x + 13, y + 5), (x + 23, y + 20)], fill=(70, 150, 80)); d.line([(x + 13, y + 5), (x + 13, y + 20)], fill=(130, 86, 50), width=2)
     elif name == "feu":
         d.rectangle([x + 8, y + 5, x + 17, y + 19], fill=ORA); d.rectangle([x + 10, y + 10, x + 15, y + 19], fill=YEL)
     else:
@@ -880,7 +886,7 @@ def frame(ep, sc, t, mouth, subs):
     for s0, s1, words in subs:
         if s0 <= t < s1:
             subtitle(d, words, sc.get("sub_y", 690))
-    life, slots = ep.get("life", 100), []
+    life, slots = ep.get("life", 100), [(n, 99.0) for n in ep.get("slots0", [])]
     for s2 in ep["scenes"]:
         for e in s2.get("events", []):
             if e.get("_t", 1e9) <= t:

@@ -21,7 +21,8 @@ Pas de public / arène : une vraie île (style voxel pixel, HUD de jeu en haut).
 ## Épisodes
 | Jour | Titre | Choix proposé | Résultat du vote |
 |---|---|---|---|
-| 1 | Le crash | A : abri sur la plage / B : explorer la forêt pour l'eau | (en attente) |
+| 1 | Le crash (publié le 07/12 ~21 h 30) | A : abri sur la plage / B : explorer la forêt pour l'eau | A (TikTok 2/2 : Le choco pops, SERDAN ; Insta 0 commentaire) |
+| 2 | L'abri (production le 08/12 matin, publication prévue le 08/12 à 19 h + story) | A : grimper au cocotier / B : forêt chercher une rivière (bête aux yeux jaunes) | (en attente) |
 
 ## État de Noé après le dernier épisode
-- Vie : 45 % · Inventaire : radio, Pince · Lieu : plage, nuit qui tombe
+- Après Jour 2 : vie 40 % (soif) · Inventaire : radio, Pince, abri (cabane en A sur la plage) · Une bête aux yeux jaunes rôde dans la forêt · Matin, très soif
