@@ -45,4 +45,5 @@ Banque d'idées :
 - « Elle est énorme… et tellement dure… j'y arriverai jamais » → une noix de COCO qu'il essaie d'ouvrir.
 - Pince sur ses fesses + Noé qui crie « AH ! Pas là ! » → le crabe l'a pincé en pêchant.
 - « Je suis tout mouillé, c'était trop bien » → il sort de la rivière / de la pluie.
-Une seule par épisode max, toujours en tout premier plan.
+OBLIGATOIRE : une accroche quiproquo NOUVELLE dans CHAQUE épisode (jamais deux fois la même), en tout premier plan, liée à l action du jour.
+Après usage, la noter dans HISTOIRE.md (colonne ou ligne « Accroche ») pour ne pas la refaire, et ajouter 2 nouvelles idées à la banque.

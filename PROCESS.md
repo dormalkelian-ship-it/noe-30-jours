@@ -9,7 +9,7 @@ Le jour de publication, mettre aussi une story Instagram (Buffer, instagram type
 1. Cloner ce dépôt. Moteur : `moteur/noe3/engine.py` (+ `moteur/noe2/noe.py` pour musique/bruitages 8-bit/sous-titres).
    Dépendances : python3, numpy, pillow, ffmpeg. Exemple d'épisode complet : `moteur/noe3/j1.py`.
 2. Lire les commentaires du dernier épisode (Chrome de Kélian : TikTok @100jours.noe, Instagram @30jours.noe), compter les votes (A/B ou les mots proposés).
-2b. LIRE RECETTE.md et l'appliquer à chaque épisode (accroche au VOUS, score du vote, vote en 1 MOT, rebondissement, légende type).
+2b. LIRE RECETTE.md et l'appliquer à chaque épisode (accroche quiproquo OBLIGATOIRE chaque jour, accroche au VOUS, score du vote, vote en 1 MOT, rebondissement, légende type).
    Une fois par semaine : regarder 3-5 séries « tu choisis » qui marchent (TikTok/Insta) et compléter RECETTE.md.
 3. Mettre à jour HISTOIRE.md (résultat du vote, état de Noé) et écrire l'épisode suivant (~60-75 s) :
    conséquence du choix, Noé drôle et réaliste (vraiment effrayé si danger), nouveau choix A/B difficile, narrateur pour le cadre/la règle.
