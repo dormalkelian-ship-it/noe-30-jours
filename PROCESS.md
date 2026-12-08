@@ -1,5 +1,7 @@
 # Procédure quotidienne (préparation vers 16 h 38, validation de Kélian, publication 19 h, heure de Paris)
 
+RÈGLE -1 : lire LECONS.md ; à la fin, y ajouter toute nouvelle erreur corrigée (1 ligne : erreur → bonne pratique).
+
 RÈGLE 0 : regarder HISTOIRE.md avant tout. Si l'épisode du jour est déjà produit (statut « prêt » ou « programmé »
 pour aujourd'hui), NE PAS en produire un nouveau : vérifier seulement que sa publication est bien programmée dans Buffer
 et prévenir Kélian. Ne produire le Jour N que si le Jour N-1 a été publié la veille (environ 21 h de votes).

@@ -1,0 +1,23 @@
+# Leçons apprises (erreurs à ne pas refaire) — à lire AVANT chaque épisode
+
+## Technique / outils
+- Ordi de Kélian : vérifier TOUT DE SUITE (device_list_dir sur Téléchargements) que le pont répond. Sinon, prévenir Kélian
+  dès le début (appli Claude + Chrome ouverts, PC allumé, PAS en veille) ou lui demander de glisser les fichiers.
+- Buffer : la publication immédiate (shareNow) a été bloquée → programmer en customScheduled à +10 min.
+  Les vidéos passent par les liens raw GitHub (un artifact Claude ne donne pas de lien mp4 direct).
+- Chrome : les captures d'écran échouent si la fenêtre n'est pas au premier plan → lire le DOM (get_page_text / javascript).
+  Puzzle anti-robot TikTok : ne jamais le résoudre ; recharger la page, souvent il disparaît.
+- Découpage des voix : utiliser asr.py (horodatage des mots), pas les silences (trop peu fiable).
+- ElevenLabs : télécharger via le bouton du lecteur (MP3), pas via le menu de l'historique.
+
+## Vidéo
+- Toujours regarder des images à 0,5 s, 1,5 s, 3,5 s puis tout l'épisode : textes qui se chevauchent (accroche vs tags),
+  soleil la nuit, décor troué, objets qui ressemblent à un mur.
+- Marche : les jambes doivent alterner (une levée pendant que l'autre est au sol). Vérifier sur 2 images.
+- Mixage : aucun bruitage ne doit couvrir la voix (raccourcir et faire un fondu).
+- Sous-titres : ne pas y mettre les didascalies (TOUSSE, RIRE…).
+- Pseudos des votants : recopiés EXACTEMENT comme dans les commentaires.
+
+## Conseils à Kélian
+- Avant de changer un horaire, vérifier ce qui en dépend (les votes ont besoin de temps → préparation à 16 h 38).
+- « Veille » ≠ « écran éteint » : en veille, le pont ne marche plus.
