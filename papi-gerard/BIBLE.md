@@ -12,8 +12,8 @@ Barre de progression vers 10 000 + Jour X/30 visibles en permanence. Si le compt
 s'il stagne → Papi déprime, drôlement (« Même mon chat ne me suit pas »).
 
 ## Ton
-Tendre et drôle : on rit AVEC Papi, jamais de lui. Il se trompe de bonne foi (selfie à l'envers, filtre chien en
-plein enterrement… non : en pleine messe du dimanche), dit les mots jeunes de travers (« c'est trop crush », « je suis en PLS de joie »).
+Tendre et drôle : on rit AVEC Papi, jamais de lui. Il se trompe de bonne foi (selfie à l'envers, filtre chien
+en pleine messe du dimanche), dit les mots jeunes de travers (« c'est trop crush », « je suis en PLS de joie »).
 Accroche quiproquo chaque jour (ex. « Elle est toute molle, ça m'arrive jamais… » → la pâte à pain ;
 « Mets-toi à quatre pattes, Josiane ! » → il cherche son dentier sous le canapé avec sa voisine).
 
