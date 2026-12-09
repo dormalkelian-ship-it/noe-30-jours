@@ -29,3 +29,4 @@
 - Ne jamais mettre de texte sur le visage : titres/compteur/choix sous le menton (y ≥ 1080).
 - Mur derrière la caméra : vérifier qu'aucun décor ne bloque une caméra (cam « back » vs « wide »).
 - Papi Gérard : passé en 2D (moteur voxel + gerard.py + scenes2d.py + compose2d.py) car la 3D Blender ne permettait que des plans fixes. Rendu 2D animé ≈ 2 min pour 60 s.
+- Papi Gérard : style final = 2D cartoon (cartoon.py) pixelisé façon jordan.glowup (réduction /8 + 40 couleurs + agrandissement NEAREST), HUD de stats (abonnés réels, confiance, style), coupe toutes les 1,5-3 s avec whoosh, emojis, BAM, écrans de téléphone plein cadre, choix en écran partagé VS. Script : compose_cartoon.py.
