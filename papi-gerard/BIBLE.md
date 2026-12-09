@@ -1,9 +1,12 @@
 # Papi Gérard, 78 ans — 30 jours pour devenir influenceur (2e série, TikTok uniquement)
 
 ## Concept
-Gérard, 78 ans, ancien boulanger, veuf, vit dans un petit village. Son petit-fils lui installe TikTok et lui lance un défi :
-« Si tu fais 10 000 abonnés en 30 jours, je t'emmène voir la mer. Sinon, tu me laisses ta 2CV. »
-Chaque jour, les abonnés choisissent en UN MOT ce que Papi tente : tendance, danse, filtre, live, collab, recette…
+Gérard, 78 ans, gros, pas beau, timide, n'a jamais rien fait de sa vie (canapé, télé, mots croisés).
+Monique, sa femme depuis 52 ans, l'a QUITTÉ : « Tu ne fais RIEN, Gérard. » Ses petits-enfants (Lucas 17 ans, Léa 14 ans)
+ne lui parlent plus : ses messages restent en « vu ». Puis il découvre que Lucas s'est moqué de lui sur TikTok
+(« mon papi il sert à rien 😂 », des millions de vues). Déclic : Gérard ouvre son propre TikTok.
+Défi : 10 000 abonnés en 30 jours pour prouver qu'il peut changer, faire revenir ses petits-enfants… et reconquérir Monique.
+Chaque jour, les abonnés choisissent en UN MOT ce que Papi améliore ou tente (look, sport, danse, cuisine, ménage, déclaration…).
 
 ## Règle clé : le VRAI compteur
 Le compteur d'abonnés affiché à l'écran = le vrai nombre d'abonnés du compte TikTok, relevé chaque jour
@@ -19,7 +22,8 @@ Accroche quiproquo chaque jour (ex. « Elle est toute molle, ça m'arrive jamais
 
 ## Personnages
 - Papi Gérard : GROS, pas beau, timide (rougit, regarde ses charentaises) : chauve avec mèche rabattue, touffes blanches, lunettes de travers scotchées, gros nez rouge, barbe de 3 jours, marcel taché sur gros ventre, charentaises, canne. Plein de choses à améliorer pour percer. Voix ElevenLabs : homme âgé français, chaleureux.
-- Lucas, 17 ans, le petit-fils (apparaît par appel vidéo).
+- Monique, 76 ans, sa femme partie (chez sa sœur), élégante, dure mais pas méchante.
+- Lucas, 17 ans, et Léa, 14 ans, les petits-enfants qui l'ignorent.
 - Josiane, 81 ans, la voisine qui veut aussi percer (rivale/alliée).
 - Pompon, le chat qui l'ignore.
 
