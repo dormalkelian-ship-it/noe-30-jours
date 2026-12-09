@@ -46,7 +46,7 @@ seg("s6_larme", D["nar_02"] + 0.4, "nar_02", z0=1.0, z1=1.12, phone="moquerie")
 seg("s7_decide", D["ger_03"] + 0.5, "ger_03", vstart=0.25, talk="ger", z0=1.1, z1=1.0)
 seg("s8_selfie", D["nar_03"] + 0.3, "nar_03", z0=1.0, z1=1.1, bigcounter=True)
 seg("s9_timide", D["ger_04"] + 0.3, "ger_04", talk="ger", z0=1.0, z1=1.1)
-seg("s9_timide", D["nar_04"] + 1.2, "nar_04", z0=1.1, z1=1.18, choice=True)
+seg("s9_timide", 4.8, None, vstart=0.0, z0=1.1, z1=1.2, choice=True)
 TOTAL = T
 NF = int(TOTAL * FPS)
 
@@ -96,6 +96,7 @@ synth("thud", SEG[3]["t1"] - 0.5, 0.9)
 for k in range(3):
     synth("ding", SEG[4]["t0"] + 0.8 + k * 1.2, 0.25)
 synth("whoosh", t_dec - 0.2, 0.6)
+synth("whoosh", SEG[-1]["t0"] + 0.4, 0.5); synth("ding", SEG[-1]["t0"] + 0.55, 0.4)
 put(os.path.join(M, "aventure.mp3"), t_dec, 0.14, 0.8, 1.5, length=TOTAL - t_dec + 0.5)
 mix = np.clip(mix, -1, 1)
 mix.tofile("/tmp/pg_mix.f32")
@@ -271,9 +272,10 @@ for fi in range(NF):
         text_block(fr, [("IL Y A 3 MOIS", (255, 240, 210))], 330, t, s["t0"] + 0.2, 70, box=(0, 0, 0, 150))
     if s.get("phone"):
         phone(fr, t, s["phone"], s["t0"] + 0.15)
-    if s.get("choice") and t >= s["vt"] + 1.0:
-        text_block(fr, [("DANSE", (255, 214, 64)), ("ou", (255, 255, 255)), ("RECETTE ?", (90, 230, 255))], 1080, t, s["vt"] + 1.0, 120)
-        text_block(fr, [("Commente un mot ↓", (255, 255, 255)), ("Abonne-toi pour faire", (255, 214, 64)), ("monter son compteur", (255, 214, 64))], 1440, t, s["vt"] + D["nar_04"] + 0.1, 60, box=(0, 0, 0, 140))
+    if s.get("choice"):
+        text_block(fr, [("PAR QUOI IL COMMENCE ?", (255, 255, 255))], 850, t, s["t0"] + 0.1, 62, box=(0, 0, 0, 150))
+        text_block(fr, [("VENTRE", (255, 214, 64)), ("ou", (255, 255, 255)), ("LUNETTES ?", (90, 230, 255))], 1240, t, s["t0"] + 0.5, 120)
+        text_block(fr, [("Commente un mot ↓", (255, 255, 255)), ("Abonne-toi pour faire", (255, 214, 64)), ("monter son compteur", (255, 214, 64))], 1600, t, s["t0"] + 1.6, 58, box=(0, 0, 0, 140))
     # sous-titres
     for (a, b, txt, who) in SUBS:
         if a <= t < b:

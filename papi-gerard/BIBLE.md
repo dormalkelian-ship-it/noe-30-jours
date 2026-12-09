@@ -36,3 +36,9 @@ Buffer : canal TikTok papigerard.78ans = 6b189e285ead0a865d63de6e (organisation 
 Votes / compteur réel : vidIQ (tiktok_profile, tiktok_comment_list) — pas besoin d'être connecté dans Chrome.
 Style (veille vidIQ 09/12) : coupes rapides et zooms sur les visages, gros plans d'expression, bruitages forts dès la 1re seconde,
 30-70 s, décor chaleureux (cuisine, salon, jardin, village) pour se distinguer de l'île de Noé.
+
+## Choix (style Jordan)
+Toujours 2 MOTS EN MAJUSCULES, d'abord sur son APPARENCE (une transformation physique visible par épisode, qui reste ensuite) :
+VENTRE ou LUNETTES, CRÂNE ou MOUSTACHE, MARCEL ou CHEMISE, DENTS ou PEAU, CHARENTAISES ou BASKETS, SPORT ou RÉGIME…
+Puis, une fois relooké : confiance, danse, cuisine, ménage, reconquête de Monique.
+Jour 1 : « Par quoi il commence ? VENTRE ou LUNETTES ? »
