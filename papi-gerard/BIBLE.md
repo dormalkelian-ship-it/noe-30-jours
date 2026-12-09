@@ -26,3 +26,9 @@ Accroche quiproquo chaque jour (ex. « Elle est toute molle, ça m'arrive jamais
 ## Format
 Même moteur que Noé (voxel pixel), 60-90 s, une partie par jour, publication TikTok via Buffer (3e canal).
 Fin de chaque épisode : choix en 2 MOTS (« DANSE ou RECETTE ? »), commente un mot + « abonne-toi pour faire monter son compteur ».
+
+## Technique
+Buffer : canal TikTok papigerard.78ans = 6b189e285ead0a865d63de6e (organisation « My organization »).
+Votes / compteur réel : vidIQ (tiktok_profile, tiktok_comment_list) — pas besoin d'être connecté dans Chrome.
+Style (veille vidIQ 09/12) : coupes rapides et zooms sur les visages, gros plans d'expression, bruitages forts dès la 1re seconde,
+30-70 s, décor chaleureux (cuisine, salon, jardin, village) pour se distinguer de l'île de Noé.
