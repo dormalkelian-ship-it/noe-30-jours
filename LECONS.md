@@ -28,3 +28,4 @@
 - Blender (pip bpy) : Cycles CPU ~10-20 s/image à 540x960 → plans fixes + variantes bouche/clignement, puis montage compose.py.
 - Ne jamais mettre de texte sur le visage : titres/compteur/choix sous le menton (y ≥ 1080).
 - Mur derrière la caméra : vérifier qu'aucun décor ne bloque une caméra (cam « back » vs « wide »).
+- Papi Gérard : passé en 2D (moteur voxel + gerard.py + scenes2d.py + compose2d.py) car la 3D Blender ne permettait que des plans fixes. Rendu 2D animé ≈ 2 min pour 60 s.

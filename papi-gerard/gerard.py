@@ -100,6 +100,8 @@ def gerard(cv, P, t, mouth=0.0):
     lrect(cv, MB, 6 * s, -14 * s, 18 * s, -4 * s, STAIN)          # tache de café
     lrect(cv, MB, -20 * s, -6 * s, -14 * s, 0, STAIN)
     lrect(cv, MTo, -44 * s, -4 * s, 44 * s, 0, PANTS)
+    if P.get("pants_open"):
+        lrect(cv, MTo, -10 * s, -4 * s, 10 * s, 4 * s, SKIN)
     neck = MTo(0, -60 * s * sq + breathe)
 
     # tête (cube, façon blocs)
@@ -177,5 +179,14 @@ def gerard(cv, P, t, mouth=0.0):
     lrect(cv, MH, -20 * s + tr, -HH + 50 * s + mw, 20 * s + tr, -HH + 59 * s + mw, WHITEHAIR, OUT)
     lrect(cv, MH, -22 * s + tr, -HH + 55 * s + mw, -16 * s + tr, -HH + 61 * s + mw, WHITEHAIR, OUT)
     lrect(cv, MH, 16 * s + tr, -HH + 55 * s + mw, 22 * s + tr, -HH + 61 * s + mw, WHITEHAIR, OUT)
+    if P.get("tears"):
+        for k, ex in enumerate((-20 * s + tr, 12 * s + tr)):
+            dy = ((t * 2.2 + k * 0.5) % 1.0) * 30 * s
+            lrect(cv, MH, ex, -HH + 50 * s + dy, ex + 5 * s, -HH + 58 * s + dy, (120, 190, 255), OUT)
+    if P.get("sweat"):
+        dy = (t * 1.6 % 1.0) * 20 * s
+        lrect(cv, MH, HW - 6 * s, -HH + 14 * s + dy, HW - 1 * s, -HH + 22 * s + dy, (150, 210, 255), OUT)
+    if P.get("red", 0) > 0:
+        lrect(cv, MH, -HW + 4 * s, -HH + 4 * s, HW - 4 * s, -HH + 18 * s, (240, 120, 110))
     arm("l")
     return MH
