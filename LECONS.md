@@ -21,3 +21,10 @@
 ## Conseils à Kélian
 - Avant de changer un horaire, vérifier ce qui en dépend (les votes ont besoin de temps → préparation à 16 h 38).
 - « Veille » ≠ « écran éteint » : en veille, le pont ne marche plus.
+
+## Papi Gérard (3D)
+- ElevenLabs peut être déconnecté : se reconnecter avec « Sign in with Google » (session Google de Kélian), jamais de mot de passe.
+- Voix Papi Gerard et Monique = Voice Design (350 crédits chacune, déjà créées : ne pas refaire). Narrateur = « Guillaume - Narrator » (bibliothèque, bouton « Utiliser la voix »).
+- Blender (pip bpy) : Cycles CPU ~10-20 s/image à 540x960 → plans fixes + variantes bouche/clignement, puis montage compose.py.
+- Ne jamais mettre de texte sur le visage : titres/compteur/choix sous le menton (y ≥ 1080).
+- Mur derrière la caméra : vérifier qu'aucun décor ne bloque une caméra (cam « back » vs « wide »).

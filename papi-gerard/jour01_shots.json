@@ -1,0 +1,184 @@
+[
+ {
+  "name": "s1_dos",
+  "set": "salon",
+  "cam": "back",
+  "g": {
+   "la": [
+    15,
+    28
+   ],
+   "ra": [
+    15,
+    28
+   ],
+   "head_tilt": 22,
+   "eyes": "closed",
+   "y": -2.6
+  },
+  "variants": [
+   "base",
+   "talk"
+  ]
+ },
+ {
+  "name": "s2_bouton",
+  "set": "salon",
+  "cam": "mid",
+  "g": {
+   "pants_open": 1,
+   "button_fly": 1,
+   "eyes": "shock",
+   "mouth": 2,
+   "la": [
+    10,
+    35
+   ],
+   "ra": [
+    10,
+    35
+   ]
+  },
+  "variants": [
+   "base"
+  ]
+ },
+ {
+  "name": "s3_salon",
+  "set": "salon",
+  "cam": "wide",
+  "g": {
+   "eyes": "sad",
+   "blush": 0,
+   "head_tilt": 6
+  },
+  "variants": [
+   "base",
+   "blink"
+  ]
+ },
+ {
+  "name": "s4_monique",
+  "set": "porte",
+  "cam": "door",
+  "g": {
+   "x": -3.4,
+   "y": -0.5,
+   "rz": -35,
+   "eyes": "shock",
+   "la": [
+    30,
+    15
+   ],
+   "ra": [
+    30,
+    15
+   ]
+  },
+  "m": {
+   "x": 0.8,
+   "y": 2.0,
+   "rz": 10,
+   "suitcase": 1,
+   "head_tilt": -5
+  },
+  "variants": [
+   "base",
+   "mtalk"
+  ]
+ },
+ {
+  "name": "s5_tel",
+  "set": "salon",
+  "cam": "face",
+  "g": {
+   "phone": "r",
+   "ra": [
+    105,
+    8
+   ],
+   "eyes": "sad",
+   "head_tilt": 10
+  },
+  "variants": [
+   "base",
+   "talk",
+   "blink"
+  ]
+ },
+ {
+  "name": "s6_larme",
+  "set": "salon",
+  "cam": "xface",
+  "g": {
+   "phone": "r",
+   "ra": [
+    105,
+    8
+   ],
+   "eyes": "sad",
+   "tears": 1,
+   "head_tilt": 8
+  },
+  "variants": [
+   "base",
+   "blink"
+  ]
+ },
+ {
+  "name": "s7_decide",
+  "set": "salon",
+  "cam": "low",
+  "g": {
+   "eyes": "determined",
+   "la": [
+    40,
+    25
+   ],
+   "ra": [
+    40,
+    25
+   ],
+   "blush": 0
+  },
+  "variants": [
+   "base",
+   "talk"
+  ]
+ },
+ {
+  "name": "s8_selfie",
+  "set": "salon",
+  "cam": "selfie",
+  "g": {
+   "eyes": "open",
+   "head_tilt": -6
+  },
+  "variants": [
+   "base",
+   "talk"
+  ]
+ },
+ {
+  "name": "s9_timide",
+  "set": "salon",
+  "cam": "face",
+  "g": {
+   "eyes": "open",
+   "head_tilt": 12,
+   "la": [
+    38,
+    -8
+   ],
+   "ra": [
+    38,
+    -8
+   ]
+  },
+  "variants": [
+   "base",
+   "talk",
+   "blink"
+  ]
+ }
+]
