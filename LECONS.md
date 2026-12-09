@@ -30,3 +30,4 @@
 - Mur derrière la caméra : vérifier qu'aucun décor ne bloque une caméra (cam « back » vs « wide »).
 - Papi Gérard : passé en 2D (moteur voxel + gerard.py + scenes2d.py + compose2d.py) car la 3D Blender ne permettait que des plans fixes. Rendu 2D animé ≈ 2 min pour 60 s.
 - Papi Gérard : style final = 2D cartoon (cartoon.py) pixelisé façon jordan.glowup (réduction /8 + 40 couleurs + agrandissement NEAREST), HUD de stats (abonnés réels, confiance, style), coupe toutes les 1,5-3 s avec whoosh, emojis, BAM, écrans de téléphone plein cadre, choix en écran partagé VS. Script : compose_cartoon.py.
+- TikTok web : les modifs de profil (photo, bio) s'affichent avec ~1 min de retard ; ne pas re-saisir. Nom d'affichage modifiable 1 fois / 7 jours (Papi : possible à partir du 16/12). Chrome est maintenant connecté au TikTok de Papi : lire les commentaires de Noé via les pages publiques ou vidIQ.
