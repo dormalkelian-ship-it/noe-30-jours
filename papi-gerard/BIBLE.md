@@ -18,7 +18,7 @@ Accroche quiproquo chaque jour (ex. « Elle est toute molle, ça m'arrive jamais
 « Mets-toi à quatre pattes, Josiane ! » → il cherche son dentier sous le canapé avec sa voisine).
 
 ## Personnages
-- Papi Gérard : béret, gilet marron, lunettes épaisses, canne. Voix ElevenLabs : homme âgé français, chaleureux.
+- Papi Gérard : GROS, pas beau, timide (rougit, regarde ses charentaises) : chauve avec mèche rabattue, touffes blanches, lunettes de travers scotchées, gros nez rouge, barbe de 3 jours, marcel taché sur gros ventre, charentaises, canne. Plein de choses à améliorer pour percer. Voix ElevenLabs : homme âgé français, chaleureux.
 - Lucas, 17 ans, le petit-fils (apparaît par appel vidéo).
 - Josiane, 81 ans, la voisine qui veut aussi percer (rivale/alliée).
 - Pompon, le chat qui l'ignore.

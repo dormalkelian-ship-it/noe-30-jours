@@ -37,9 +37,9 @@ def shot(params, mouth=0.0, t=0.4, z=1.9, oy=-10, ox=60):
     return img
 
 poses = [
-    ("Bonjour !", dict(mood="happy", laS=150, laE=-20)),
+    ("timide", dict(mood="sad", shy=1.0, lookY=3, look=-1, laS=4, laE=-25, raS=4, raE=-25, head=8)),
     ("TikTok ??", dict(mood="shock", hold_l="phone", laS=120, laE=60, cane=True)),
-    ("Ça parle", dict(mood="normal", hold_r="baguette", raS=60, raE=40)),
+    ("Ça parle", dict(mood="normal", hold_r="mug", raS=60, raE=60)),
 ]
 frames = []
 for name, p in poses:
@@ -50,7 +50,7 @@ for i, f in enumerate(frames):
     sheet.paste(f, (i * 270, 0))
 sheet.save("/tmp/gerard_poses.png")
 # photo de profil : gros plan visage
-img = shot(dict(mood="happy", hold_l="phone", laS=120, laE=60), z=3.0, oy=-70, ox=10)
+img = shot(dict(mood="question", shy=1.0, hold_l="phone", laS=120, laE=60), z=3.0, oy=-70, ox=10)
 pp = img.crop((0, 210, 540, 750)).resize((1080, 1080), Image.NEAREST)
 pp.save("/tmp/gerard_pp.png")
 print("ok")
