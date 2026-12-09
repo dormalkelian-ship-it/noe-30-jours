@@ -204,7 +204,7 @@ def s_choice(c):
 
 def choice_cam(c):
     op = c.L(1, 3.2) if len(c.sc["_lines"]) > 1 else 99
-    return K(dict(x=400, y=600, z=1.05), [(c.L(1), dict(x=400, y=600, z=1.15), 1.0), (op, dict(x=600, y=640, z=2.4), 0.25)]).at(c.lt)
+    return K(dict(x=400, y=600, z=1.05), [(c.L(1), dict(x=400, y=600, z=1.15), 1.0), (op, dict(x=725, y=660, z=2.6), 0.25)]).at(c.lt)
 
 
 def choice_overlay(c, img, d):
