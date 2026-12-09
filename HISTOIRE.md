@@ -28,4 +28,4 @@ Pas de public / arène : une vraie île (style voxel pixel, HUD de jeu en haut).
 - Après Jour 2 : vie 40 % (soif) · Inventaire : radio, Pince, abri (cabane en A sur la plage) · Une bête aux yeux jaunes rôde dans la forêt · Matin, très soif
 
 - Jour 2 → vote : B FORÊT (1 vote TikTok : Leo.lr ; 0 Instagram).
-- Jour 3 « La forêt » : quiproquo (il creuse « plus profond… ça sort ! » = source d'eau), forêt, rivière (+20 vie → 60), traces géantes, la bête dort sur un sac de secours de l'avion. Choix : SAC ou FUITE. Fin : la bête ouvre un œil.
+- Jour 3 « La forêt » : quiproquo (il creuse « plus profond… ça sort ! » = source d'eau), forêt, rivière (+20 vie → 60), traces géantes, la bête dort sur un sac de secours de l'avion. Choix : SAC ou FUITE. Fin : la bête ouvre un œil. Publié le 09/12 à 21 h (TikTok + Reel + story Insta).
