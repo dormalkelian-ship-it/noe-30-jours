@@ -33,7 +33,7 @@
 6. **Le compteur reste visible** : Jour X/30, Vie %, Secours J-X.
 7. **Légende** : 1re ligne = résultat drôle + 💀 ; 2e ligne = « MOT1 ou MOT2 ? Commente un mot 👇 » ;
    puis le merci aux pseudos et 4 à 6 hashtags (#serieanimee #survie #tuchoisis #pixelart #noe30jours).
-8. **Durée** : 60 à 90 s, une partie par jour à 19 h.
+8. **Durée** : 65 à 90 s, JAMAIS moins de 61 s (TikTok ne rémunère que les vidéos de plus d'une minute). Une partie par jour.
 9. **Réponses aux commentaires** (après l'OK de Kélian) : en tant que Noé, courtes et drôles, et toujours relancer
    le vote (« Note ton mot pour demain 👀 »).
 
